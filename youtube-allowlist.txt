@@ -1,0 +1,14 @@
+@@||youtube.com^
+@@||www.youtube.com^
+@@||m.youtube.com^
+@@||youtubei.googleapis.com^
+@@||yt3.ggpht.com^
+@@||ytimg.com^
+@@||googlevideo.com^
+@@||i.ytimg.com^
+@@||s.ytimg.com^
+@@||ytstatic.l.google.com^
+@@||clients1.google.com^
+@@||clients3.google.com^
+@@||clients6.google.com^
+@@||redirector.googlevideo.com^
